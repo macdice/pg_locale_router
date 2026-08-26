@@ -26,15 +26,6 @@ static char *pg_locale_router_icu_libicui18n_path;
 static char *pg_locale_router_icu_libicuuc_path;
 
 
-
-
-static pg_locale_t pg_locale_router_create_pg_locale(char collprovider,
-						     Oid collid,
-						     MemoryContext context);
-static char *pg_locale_router_actual_version(char collprovider,
-					     const char *locale_name);
-
-
 PG_MODULE_MAGIC_EXT(
                     .name = "pg_locale_router",
                     .version = PG_VERSION
